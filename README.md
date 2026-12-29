@@ -6,6 +6,10 @@
 
 Create clean, simple-style alphabet tracing worksheets for preschool, pre-K, and kindergarten learners right in your browser—no design software required. **Alphabet Practice Worksheet Maker** lets you customize uppercase and lowercase practice modes, switch between dotted, dashed, or light tracing guides, choose banner or minimal tile frames, personalize student header labels, and export 100% vector PDFs sized for US Letter or A4 paper.
 
+Visit [https://printreadytool.com/tools/alphabet-practice-worksheet-maker](https://printreadytool.com/tools/alphabet-practice-worksheet-maker) to try out online tool.
+
+![Alphabet Practice Worksheet Maker](https://static.printreadytool.com/tool-preview/1798535465858-vw0d0z.png)
+
 ## Key Features
 
 - **Four Alphabet Practice Modes** — Generate single-page **A–Z Upper**, **a–z Lower**, or **Aa–Zz Paired** worksheets, or select **Both A–Z & a–z** to produce a matched 2-page printable packet automatically stacked in the live preview.
@@ -20,21 +24,21 @@ Create clean, simple-style alphabet tracing worksheets for preschool, pre-K, and
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white minimalist frame with clean dark charcoal tracing guides | Daily classroom copies, homework packets, and low-ink home printing |
-| **Soft Sky** | Pro | Pastel sky-blue outer frame with a rounded white sheet and soft slate-blue dotted tiles | Take-home practice binders, laminated dry-erase sheets, and preschool centers |
-| **Warm Peach** | Pro | Soft pastel peach outer frame with warm blush-taupe tiles and rich espresso-charcoal ink | Homeschool portfolios, morning work folders, and warm-toned printables |
-| **Mint Garden** | Pro | Gentle sage-mint outer frame with muted eucalyptus tiles and deep forest-slate ink | Calm learning stations, phonics notebooks, and reusable tracing mats |
+| Theme           | Tier | Visual Style                                                                             | Best For                                                                      |
+| --------------- | ---- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **Ink Saver**   | Free | Crisp black-and-white minimalist frame with clean dark charcoal tracing guides           | Daily classroom copies, homework packets, and low-ink home printing           |
+| **Soft Sky**    | Pro  | Pastel sky-blue outer frame with a rounded white sheet and soft slate-blue dotted tiles  | Take-home practice binders, laminated dry-erase sheets, and preschool centers |
+| **Warm Peach**  | Pro  | Soft pastel peach outer frame with warm blush-taupe tiles and rich espresso-charcoal ink | Homeschool portfolios, morning work folders, and warm-toned printables        |
+| **Mint Garden** | Pro  | Gentle sage-mint outer frame with muted eucalyptus tiles and deep forest-slate ink       | Calm learning stations, phonics notebooks, and reusable tracing mats          |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using **Ink Saver** include a subtle centered `PrintReadyTool.com` footer credit; Pro members and all Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -53,21 +57,27 @@ Create clean, simple-style alphabet tracing worksheets for preschool, pre-K, and
 ## Frequently Asked Questions
 
 ### Why are vector tracing letters better than image worksheets?
+
 Every dot, dash, curve, and tile border is drawn as pure scalable vector geometry rather than a pixelated image. Letters print razor-sharp at any DPI on home inkjets, school copiers, and commercial printers.
 
 ### How do I create both uppercase and lowercase pages at once?
+
 Select **Both A–Z & a–z** under **2. Alphabet & Tracing Style**. The live preview automatically stacks Page 1 (Uppercase A–Z) and Page 2 (Lowercase a–z), and clicking **Download Vector PDF** exports both pages into one multi-page PDF.
 
 ### Can I hide or rename the Name and Class lines?
+
 Yes. Turn off **Show Student Info Row** under **1. Worksheet Copy & Header** for clean home practice sheets, or edit **Left Label** and **Right Label** to display custom classroom fields such as `Student:`, `Date:`, or `Grade:`.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch freely between **Soft Sky**, **Warm Peach**, and **Mint Garden**, customize every option, and zoom into the live preview before choosing to download with Pro access—or switch back to **Ink Saver** for free export.
 
 ### Does the exported worksheet include a watermark?
+
 Free-tier downloads using the free **Ink Saver** theme display a subtle, centered `PrintReadyTool.com` credit in the footer. Pro members export free themes without a watermark, and Pro themes never include a watermark.
 
 ### Will my worksheet settings stay saved if I refresh?
+
 Yes. Your title, instruction line, student header settings, letter case, tracing style, tile shape, paper size, and theme are automatically saved locally in your browser so you can return later without re-entering them.
 
 ## Keywords

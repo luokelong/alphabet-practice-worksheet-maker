@@ -1,0 +1,8 @@
+{
+  "name": "Alphabet Practice Worksheet Maker",
+  "description": "Customize letter case, tracing style, tiles & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
